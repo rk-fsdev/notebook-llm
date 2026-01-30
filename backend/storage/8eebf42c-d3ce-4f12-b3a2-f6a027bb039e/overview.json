@@ -1,0 +1,11 @@
+{
+  "title": "Experienced Golang Engineer",
+  "summary": "Watson Wong is an accomplished Software Engineer specializing in scalable microservices, high-performance backends, RESTful API design, and cloud services. With over a decade of experience improving system reliability, performance, and standards within tech organizations.",
+  "generatedAt": 1765460694337,
+  "followups": [
+    "Can you elaborate on how Watson Wong optimizes caching patterns?",
+    "How did the transition from Java to Golang microservices impact operational efficiency for Watson?",
+    "What strategies does Watson employ to ensure data consistency across distributed systems?"
+  ],
+  "emoji": "🎨"
+}
